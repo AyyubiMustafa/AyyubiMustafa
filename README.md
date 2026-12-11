@@ -25,10 +25,10 @@ const ayyubi = {
   role: "Frontend Developer",
   nextGoal: "Full-Stack Development",
   location: "Karachi, Pakistan",
-  workingWith: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "MySQL"],
+  workingWith: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "Python", "Flask", "MySQL"],
   familiarWith: ["TypeScript", "PHP"],
   learning: ["React", "Next.js", "Node.js"],
-  tools: ["Git", "GitHub", "Vercel"],
+  tools: ["Git", "GitHub", "Vercel", "PythonAnywhere"],
   mindset: "Learn. Build. Understand. Improve."
 };
 ```
@@ -37,7 +37,7 @@ const ayyubi = {
 
 ## 🛠️ Tech Stack
 
-**Working Knowledge:** HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules · MySQL · Git · GitHub · Vercel
+**Working Knowledge:** HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules · Python · Flask · MySQL · Git · GitHub · Vercel · PythonAnywhere
 **Familiar:** TypeScript · PHP
 **Currently Learning:** React · Next.js · Node.js
 
@@ -47,11 +47,20 @@ const ayyubi = {
 
 | Project | What it is | Links |
 |---|---|---|
+| **Hospital Management System** | Full-stack web app — Python/Flask backend, Bootstrap frontend, patients, appointments, rooms and billing, deployed live | [Live Site](https://ayyubimustafa.pythonanywhere.com) · [Code](https://github.com/AyyubiMustafa/Hospital-Management-System) |
 | **Personal Portfolio** | My portfolio — dark editorial design, real projects, honest skills | [Live Site](https://ayyubimustafa.vercel.app/) |
+| **Python Bank Project** | Mini banking system in Python — create account, login with PIN, deposit, withdraw, balance and statement | [Code](https://github.com/AyyubiMustafa/Python-Bank-Project) |
 | **Precision Calculator** | A clean, professional calculator in HTML, CSS & JavaScript | [Code](https://github.com/AyyubiMustafa/Calculator) |
 | **Chapter & Co. Bookstore UI** | Bookstore interface in HTML + Bootstrap CSS | *Publishing to GitHub* |
 | **Personal To-Do & Focus App** | Tasks, reminders, Pomodoro timer, screen-time tracking, 30-day history | *Publishing to GitHub* |
 | **Movies Website Interface** | A movies website interface | *Publishing to GitHub* |
+
+## 📚 Practice Repos
+
+| Repo | What it covers |
+|---|---|
+| [JavaScript-Practice](https://github.com/AyyubiMustafa/JavaScript-Practice) | Variables, strings, data types, arrays, loops and functions — organised by topic |
+| [HTML-Practice](https://github.com/AyyubiMustafa/HTML-Practice) | HTML assignment practical — tags, semantic elements and media |
 
 > **My principle:** Every project should teach me something I didn't understand before I started it.
 
