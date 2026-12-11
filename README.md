@@ -61,6 +61,7 @@ const ayyubi = {
 |---|---|
 | [JavaScript-Practice](https://github.com/AyyubiMustafa/JavaScript-Practice) | Variables, strings, data types, arrays, loops and functions — organised by topic |
 | [HTML-Practice](https://github.com/AyyubiMustafa/HTML-Practice) | HTML assignment practical — tags, semantic elements and media |
+| [CSS-Practice](https://github.com/AyyubiMustafa/CSS-Practice) | CSS projects — animations, image galleries, navigation bar and responsive design |
 
 > **My principle:** Every project should teach me something I didn't understand before I started it.
 
