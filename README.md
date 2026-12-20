@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Ayyubi Mustafa** — a frontend developer from **Karachi, Pakistan**, studying software engineering across three programs at once. I learn by building: every project starts as a problem understood first, then solved with the simplest code that respects it.
+Hi, I'm **Ayyubi Mustafa** — a frontend developer from **Karachi, Pakistan**, studying software engineering through my diploma programs. I learn by building: every project starts as a problem understood first, then solved with the simplest code that respects it.
 
 🎯 **Goal:** To Become A Full Stack MERN Developer.
 📍 **Location:** Karachi, Pakistan
