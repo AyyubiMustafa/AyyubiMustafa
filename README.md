@@ -1,6 +1,6 @@
 # AYYUBI MUSTAFA
 
-### Frontend Developer · Aspiring Full-Stack Developer
+### Frontend Developer · Python & Agentic AI · Aspiring Full-Stack Developer
 
 **Turning ideas into interfaces. Turning curiosity into code.**
 
@@ -14,91 +14,70 @@
 
 ## 👋 About Me
 
-Hi, I'm **Ayyubi Mustafa** — a frontend developer from **Karachi, Pakistan**, studying software engineering through my diploma programs. I learn by building: every project starts as a problem understood first, then solved with the simplest code that respects it.
+Hi, I'm **Ayyubi Mustafa** — a frontend developer from **Karachi, Pakistan**. I learn by building: every project starts as a problem understood first, then solved with the simplest code that respects it. My work on this profile is organized into two tracks: **Web Development** and **Python & Agentic AI**.
 
-🎯 **Goal:** To Become A Full Stack MERN Developer.
-📍 **Location:** Karachi, Pakistan
-💼 **Open to:** Frontend developer roles, internships, freelance projects.
+- 🎯 **Goal:** To become a Full-Stack MERN Developer.
+- 📍 **Location:** Karachi, Pakistan
+- 💼 **Open to:** Frontend developer roles, internships, freelance projects.
+- 🌐 **Portfolio:** [ayyubimustafa.vercel.app](https://ayyubimustafa.vercel.app/) *(live site only — portfolio code is kept private)*
 
-```js
-const ayyubi = {
-  role: "Frontend Developer",
-  nextGoal: "Full-Stack Development",
-  location: "Karachi, Pakistan",
-  workingWith: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "Python", "Flask", "MySQL"],
-  familiarWith: ["TypeScript", "PHP"],
-  learning: ["React", "Next.js", "Node.js"],
-  tools: ["Git", "GitHub", "Vercel", "PythonAnywhere"],
-  mindset: "Learn. Build. Understand. Improve."
-};
-```
+---
+
+## 🌐 Web Development
+
+HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules · Flask templates
+
+| Project | What it is | Links |
+|---|---|---|
+| **Hospital Management System** | Full-stack web app — Python/Flask backend, Bootstrap frontend, patient records & appointments | [Live](https://ayyubimustafa.pythonanywhere.com/) · [Code](https://github.com/AyyubiMustafa/Hospital-Management-System) |
+| **Personal Portfolio** | My portfolio — dark editorial design, real projects, honest skills | [Live Site](https://ayyubimustafa.vercel.app/) |
+| **Hackathon Projects** | HTML, CSS & JavaScript projects built during hackathons | [Code](https://github.com/AyyubiMustafa/hackathon-projects) |
+| **Precision Calculator** | A working calculator with a polished UI | [Code](https://github.com/AyyubiMustafa/Calculator) |
+| **CV** | My resume built with HTML & CSS | [Code](https://github.com/AyyubiMustafa/CV) |
+| **SMIT Assignments** | HTML & CSS coursework assignments | [Code](https://github.com/AyyubiMustafa/SMIT_Assignments) |
+
+**Practice repositories:** [JavaScript-Practice](https://github.com/AyyubiMustafa/JavaScript-Practice) · [HTML-Practice](https://github.com/AyyubiMustafa/HTML-Practice) · [CSS-Practice](https://github.com/AyyubiMustafa/CSS-Practice)
+
+**JavaScript topic practice:** [JavaScript-SMIT-](https://github.com/AyyubiMustafa/JavaScript-SMIT-) · [JS-Data-Types-SMIT-](https://github.com/AyyubiMustafa/JS-Data-Types-SMIT-) · [JS-Operators-SMIT-](https://github.com/AyyubiMustafa/JS-Operators-SMIT-) · [Variables-In-JS-SMIT-](https://github.com/AyyubiMustafa/Variables-In-JS-SMIT-) · [If-Statement-In-JS-SMIT-](https://github.com/AyyubiMustafa/If-Statement-In-JS-SMIT-) · [Loops-In-JS-SMIT-](https://github.com/AyyubiMustafa/Loops-In-JS-SMIT-)
+
+---
+
+## 🐍 Python & Agentic AI
+
+Python · Flask · MySQL · Agentic AI concepts & practice
+
+| Project | What it is | Links |
+|---|---|---|
+| **Agentic-AI** | Python practice and projects exploring agentic AI | [Code](https://github.com/AyyubiMustafa/Agentic-AI) |
+| **Python-Practice** | Python practice exercises, from basics to OOP | [Code](https://github.com/AyyubiMustafa/Python-Practice) |
+| **Smart Restaurant Management System** | Restaurant management system built in Python | [Code](https://github.com/AyyubiMustafa/smart-restaurant-management-system) |
+| **Python Bank Project** | OOP-based banking system with accounts, deposits, withdrawals & balance checks | [Code](https://github.com/AyyubiMustafa/Python-Bank-Project) |
+| **Calculator (Python)** | A calculator built in Python | [Code](https://github.com/AyyubiMustafa/Calculator_PYTHON) |
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Working Knowledge:** HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules · Python · Flask · MySQL · Git · GitHub · Vercel · PythonAnywhere
-**Familiar:** TypeScript · PHP
-**Currently Learning:** React · Next.js · Node.js
+- **Web Development:** HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules
+- **Python & Agentic AI:** Python · Flask · MySQL · Agentic AI
+- **Familiar:** TypeScript · PHP
+- **Currently Learning:** React · Next.js · Node.js
+- **Tools:** Git · GitHub · Vercel · PythonAnywhere
 
 ---
 
-## 🚀 Projects
+## 🧠 How I Think
 
-| Project | What it is | Links |
-|---|---|---|
-| **Hospital Management System** | Full-stack web app — Python/Flask backend, Bootstrap frontend, patients, appointments, rooms and billing, deployed live | [Live Site](https://ayyubimustafa.pythonanywhere.com) · [Code](https://github.com/AyyubiMustafa/Hospital-Management-System) |
-| **Personal Portfolio** | My portfolio — dark editorial design, real projects, honest skills | [Live Site](https://ayyubimustafa.vercel.app/) |
-| **Python Bank Project** | Mini banking system in Python — create account, login with PIN, deposit, withdraw, balance and statement | [Code](https://github.com/AyyubiMustafa/Python-Bank-Project) |
-| **Precision Calculator** | A clean, professional calculator in HTML, CSS & JavaScript | [Code](https://github.com/AyyubiMustafa/Calculator) |
-| **Chapter & Co. Bookstore UI** | Bookstore interface in HTML + Bootstrap CSS | *Publishing to GitHub* |
-| **Personal To-Do & Focus App** | Tasks, reminders, Pomodoro timer, screen-time tracking, 30-day history | *Publishing to GitHub* |
-| **Movies Website Interface** | A movies website interface | *Publishing to GitHub* |
-
-## 📚 Practice Repos
-
-| Repo | What it covers |
-|---|---|
-| [JavaScript-Practice](https://github.com/AyyubiMustafa/JavaScript-Practice) | Variables, strings, data types, arrays, loops and functions — organised by topic |
-| [HTML-Practice](https://github.com/AyyubiMustafa/HTML-Practice) | HTML assignment practical — tags, semantic elements and media |
-| [CSS-Practice](https://github.com/AyyubiMustafa/CSS-Practice) | CSS projects — animations, image galleries, navigation bar and responsive design |
-
-> **My principle:** Every project should teach me something I didn't understand before I started it.
+- **Understand before building.** I break the problem down first — the code comes second.
+- **No shortcut past understanding.** If I can't explain why it works, I don't ship it yet.
+- **Honest about levels.** Everything here is labeled by what I can actually do, not what I wish I could.
 
 ---
 
-## 🎓 Education
-
-| Program | Institute | Status |
-|---|---|---|
-| ADSE — Advanced Diploma in Software Engineering | Aptech | 1st semester completed (from July 2026) |
-| Modern Web & App Development | Saylani Mass IT Training (SMIT) | 1st semester completed (from August 2026) |
-| DAE — Software Engineering | Aligarh Institute of Technology (AIT) | 1st semester completed (from September 2026) |
-
----
-
-## 💭 How I Think
-
-**01 — Understand Before You Memorize** — Knowing why something works is more valuable than blindly copying code.
-**02 — Build Before You Feel Ready** — Small, completed projects create experience that tutorials alone cannot provide.
-**03 — Improve Through Feedback** — Errors are information. Code reviews are opportunities. Progress comes from being willing to learn.
-
-Beyond the code, I'm curious about technology, human psychology and critical thinking — how people understand and interact with the world. I believe combining technical ability with clear thinking helps create more thoughtful, useful digital experiences.
-
----
-
-## 📈 GitHub Stats
-
-![Ayyubi's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyyubiMustafa&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyyubiMustafa&layout=compact&theme=dark)
-
----
-
-## 🤝 Let's Connect
+## 🤝 Connect
 
 - 🌐 **Portfolio:** [ayyubimustafa.vercel.app](https://ayyubimustafa.vercel.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/ayyubimustafa](https://www.linkedin.com/in/ayyubimustafa)
-- 📧 **Email:** [ayyubimustafaahmed@gmail.com](mailto:ayyubimustafaahmed@gmail.com)
+- 📧 **Email:** ayyubimustafaahmed@gmail.com
 
-**Thanks for visiting my profile.**
-*Stay curious. Keep building. Never stop improving.*
+*Learn. Build. Understand. Improve.*
