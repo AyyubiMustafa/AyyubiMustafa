@@ -31,7 +31,7 @@ HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · CSS Modules · Flask
 |---|---|---|
 | **Hospital Management System** | Full-stack web app — Python/Flask backend, Bootstrap frontend, patient records & appointments | [Live](https://ayyubimustafa.pythonanywhere.com/) · [Code](https://github.com/AyyubiMustafa/Hospital-Management-System) |
 | **Personal Portfolio** | My portfolio — dark editorial design, real projects, honest skills | [Live Site](https://ayyubimustafa.vercel.app/) |
-| **Hackathon Projects** | HTML, CSS & JavaScript projects built during hackathons | [Code](https://github.com/AyyubiMustafa/hackathon-projects) |
+| **Hackathon Projects** | Daewoo website interface built with HTML, CSS & Bootstrap during a hackathon | [Live](https://daewoo-pakistan-express.netlify.app) · [Code](https://github.com/AyyubiMustafa/hackathon-projects) |
 | **Precision Calculator** | A working calculator with a polished UI | [Code](https://github.com/AyyubiMustafa/Calculator) |
 | **CV** | My resume built with HTML & CSS | [Code](https://github.com/AyyubiMustafa/CV) |
 | **SMIT Assignments** | HTML & CSS coursework assignments | [Code](https://github.com/AyyubiMustafa/SMIT_Assignments) |
@@ -48,9 +48,9 @@ Python · Flask · MySQL · Agentic AI concepts & practice
 
 | Project | What it is | Links |
 |---|---|---|
-| **Agentic-AI** | Python practice and projects exploring agentic AI | [Code](https://github.com/AyyubiMustafa/Agentic-AI) |
-| **Python-Practice** | Python practice exercises, from basics to OOP | [Code](https://github.com/AyyubiMustafa/Python-Practice) |
-| **Smart Restaurant Management System** | Restaurant management system built in Python | [Code](https://github.com/AyyubiMustafa/smart-restaurant-management-system) |
+| **Agentic-AI** | Python practice and projects exploring agentic AI, as Jupyter notebooks | [Code](https://github.com/AyyubiMustafa/Agentic-AI) |
+| **Python-Practice** | Python practice — variables, data types, loops, lists, dictionaries, strings & functions | [Code](https://github.com/AyyubiMustafa/Python-Practice) |
+| **Smart Restaurant Management System** | Restaurant management system in Python — menu, orders, billing & customers | [Code](https://github.com/AyyubiMustafa/smart-restaurant-management-system) |
 | **Python Bank Project** | OOP-based banking system with accounts, deposits, withdrawals & balance checks | [Code](https://github.com/AyyubiMustafa/Python-Bank-Project) |
 | **Calculator (Python)** | A calculator built in Python | [Code](https://github.com/AyyubiMustafa/Calculator_PYTHON) |
 
